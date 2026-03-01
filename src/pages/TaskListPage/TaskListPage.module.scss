@@ -1,0 +1,63 @@
+.page {
+	background: #ecedf6;
+	padding: 20px;
+}
+
+.container {
+	margin: 0 auto;
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+.filters {
+	display: flex;
+	gap: 10px;
+
+	button {
+		padding: 12px 24px;
+		border: none;
+		background-color: #fff;
+		color: #6b7280;
+		cursor: pointer;
+		border-radius: 8px;
+		font-size: 14px;
+		font-weight: 500;
+		transition: all 0.2s;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+		&.active {
+			background-color: #6366f1;
+			color: white;
+		}
+
+		&:hover:not(.active) {
+			background-color: #f9fafb;
+		}
+	}
+}
+
+.tasksWrapper {
+	background-color: #ecedf6;
+	border-radius: 16px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.taskItemWrapper {
+	padding-bottom: 12px;
+
+	&:last-child {
+		padding-bottom: 0;
+	}
+}
+
+.emptyState {
+	text-align: center;
+	color: #9ca3af;
+	padding: 40px;
+	font-size: 14px;
+}
